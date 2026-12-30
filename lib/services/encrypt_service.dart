@@ -6,8 +6,8 @@ import 'package:encrypt/encrypt.dart' as encrypt;
 import 'package:kurbandas/core/utils/extensions/map_extensions.dart';
 
 class EncryptService {
-  static const String Salt = "v6usbfx8qh8brszlwhze9qh7ca9l3dwza6wamfxhbwtr",
-   Key = "vyx3rlzkonbfjcreu3w44o9sarg5fe1whf1edcypbc33";
+  static const String Salt = "el3ct2z4mnn1obvk2mfqz6y2wbla0h07b7wb3wh6ky6p",
+      Key = "3qz3jpmn6rvq7sszs46t6a3saki570c5g3vu66l0myhv";
 
   /// Encrypts a string using AES encryption with PBKDF2 key derivation.
   Future<String> encryptMap(Map<String, dynamic> map) async {
